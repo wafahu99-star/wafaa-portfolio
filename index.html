@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>معمل الدراسات الاجتماعية الرقمي</title>
+<meta name="description" content="نستكشف المكان، ونعيش التاريخ، ونتعلم بالتجربة. ألعاب وفيديوهات ومختبر افتراضي للدراسات الاجتماعية.">
+<meta name="theme-color" content="#4b0c16">
+<link rel="icon" href="images/sadu.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <h1 class="sr">معمل الدراسات الاجتماعية الرقمي</h1>
+  <p class="sr">نستكشف المكان... ونعيش التاريخ... ونتعلم بالتجربة.</p>
+  <img src="images/hero.webp" width="1672" height="941" alt="">
+  <a class="hot games" href="#games" aria-label="الألعاب التعليمية" tabindex="-1"></a>
+  <a class="hot videos" href="#videos" aria-label="الفيديوهات التعليمية" tabindex="-1"></a>
+  <a class="hot lab" href="#lab" aria-label="المختبر الافتراضي" tabindex="-1"></a>
+</header>
+<nav id="nav" aria-label="أقسام المعمل"></nav>
+<main>
+  <div class="filter" id="filter" role="group" aria-label="اختيار الصف"></div>
+  <div id="sections"></div>
+  <p id="none" hidden>لا توجد مواد لهذا الصف حتى الآن.</p>
+</main>
+<div class="sadu"></div>
+<footer>إعداد المعلمة: وفاء العيد<br><small>التعليق الصوتي في فيديو البركان: elevenlabs.io</small></footer>
+<dialog id="player" aria-labelledby="vt"><header><h2 id="vt"></h2><button id="vx">إغلاق</button></header><video id="v" controls playsinline></video></dialog>
+<script src="content.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
